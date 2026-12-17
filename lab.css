@@ -1,0 +1,33 @@
+body{max-width:1480px;padding-top:18px}
+header{margin-bottom:14px}a,#dev,#feedback,#notice,#report{color:var(--gold)}
+main{grid-template-columns:1fr 1.65fr 1.08fr;gap:12px}
+section{padding:17px}button,select,input{font:inherit;font-size:13px}
+button{padding:7px 10px;touch-action:none;user-select:none}
+p,#hint,#mix{font-size:13px;color:#c2d2b8}
+#tabs,#liquids,#actions,#io,#vials{display:flex;gap:5px;justify-content:center;flex-wrap:wrap;margin:10px 0}
+#tabs button,#liquids button{flex:1;padding:6px 2px}
+#tabs svg,#liquids svg,#vials svg{display:block;height:48px;width:100%;margin:auto}
+#tabs button.sel{border-bottom:3px solid #ecc881}
+#plants button{display:grid;grid-template-columns:30px 1fr;line-height:1.4}
+#plants svg{width:30px}#plants small{grid-column:2}
+#vials button{width:31%;padding:3px;font-size:11px}
+#art{touch-action:none;cursor:grab;user-select:none;background:radial-gradient(ellipse,#76906444,transparent 70%)}
+#art svg{width:100%;height:222px;pointer-events:none}
+#art:active svg{transform:translateY(3px)}
+#pack{margin:10px auto}#pack button{font-size:11px}
+#shelves{display:flex;gap:5px;margin-bottom:10px;border-bottom:4px double var(--gold);padding-bottom:8px}
+#shelves button{flex:1;padding:7px 1px;font-size:11px}
+#analysis{border-top:1px solid var(--line);font-size:12px;text-align:left}
+#analysis button{padding:3px 6px;margin:3px;font-size:12px}
+table{width:100%;font-size:13px;text-align:right}td:first-child,th:first-child{text-align:left}
+td:nth-child(2){background:linear-gradient(90deg,#618b6c88 var(--pct),transparent var(--pct))}
+#feedback{white-space:pre-line}#feedback,#warnings{font-size:13px}
+dialog{max-height:92vh}select,input{background:#11241b;padding:8px;border:1px solid var(--line);border-radius:4px;min-width:0}
+#fields{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+#fields label{font-size:12px;color:#d9ddc7;display:grid;gap:3px;min-width:0}
+#fields p,#fields h3{grid-column:1/-1;margin:4px 0}
+#entries button{display:block;margin:12px 0;text-align:left}
+#editor .line{flex-wrap:wrap}#row{flex:1}#notice{min-height:46px}
+#report{font-size:14px}
+@media(max-width:1050px){main{grid-template-columns:1fr 1.3fr}}
+@media(max-width:650px){#tabs{flex-wrap:nowrap}#tabs button{font-size:11px}#art svg{height:174px}dialog{padding:14px}#plants{grid-template-columns:repeat(2,1fr)}}

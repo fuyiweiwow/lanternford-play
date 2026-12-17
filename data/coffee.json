@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "components": {
+    "aroma": {
+      "name": "焙香",
+      "press": 15,
+      "oil": 80,
+      "loss": 65
+    }
+  },
+  "materials": {
+    "bean": {
+      "name": "焙烤咖啡豆",
+      "color": "#c58b61",
+      "grind": 100,
+      "press": 25,
+      "parts": {
+        "aroma": 36,
+        "spark": 12,
+        "steady": 12
+      }
+    }
+  },
+  "recipes": {
+    "coffee": {
+      "name": "林间咖啡",
+      "parts": {
+        "aroma": 60,
+        "spark": 20,
+        "steady": 20
+      },
+      "effect": "energy",
+      "power": 45,
+      "dose": 10,
+      "min": 0.15,
+      "match": 78
+    }
+  }
+}

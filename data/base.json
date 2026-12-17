@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "components": {
+    "life": {
+      "name": "生命",
+      "press": 95,
+      "oil": 60,
+      "loss": 10
+    },
+    "spark": {
+      "name": "活性",
+      "press": 95,
+      "oil": 50,
+      "loss": 55
+    },
+    "steady": {
+      "name": "稳定",
+      "press": 40,
+      "oil": 100,
+      "loss": 0
+    },
+    "seed": {
+      "name": "生机",
+      "press": 75,
+      "oil": 40,
+      "loss": 15
+    },
+    "frost": {
+      "name": "寒霜",
+      "press": 55,
+      "oil": 30,
+      "loss": 70
+    },
+    "dust": {
+      "name": "杂质",
+      "press": 10,
+      "oil": 85,
+      "loss": 0
+    }
+  },
+  "materials": {
+    "moss": {
+      "name": "灵苔草",
+      "color": "#90cf89",
+      "grind": 100,
+      "press": 60,
+      "parts": {
+        "life": 30,
+        "spark": 12.5,
+        "steady": 7.5
+      }
+    },
+    "berry": {
+      "name": "赤露果",
+      "color": "#eb8175",
+      "grind": 100,
+      "press": 100,
+      "parts": {
+        "life": 40,
+        "spark": 20,
+        "steady": 5,
+        "dust": 15
+      }
+    },
+    "root": {
+      "name": "银须根",
+      "color": "#d7c398",
+      "grind": 100,
+      "press": 60,
+      "parts": {
+        "life": 18,
+        "spark": 4,
+        "steady": 12,
+        "seed": 6
+      }
+    },
+    "heart": {
+      "name": "心灯籽",
+      "color": "#ffa764",
+      "grind": 100,
+      "press": 60,
+      "parts": {
+        "life": 35,
+        "spark": 20,
+        "steady": 10,
+        "seed": 35
+      }
+    },
+    "ice": {
+      "name": "冰晶花",
+      "color": "#86d8f4",
+      "grind": 100,
+      "press": 60,
+      "parts": {
+        "spark": 15,
+        "steady": 15,
+        "frost": 70
+      }
+    },
+    "bud": {
+      "name": "夜卷芽",
+      "color": "#b6baee",
+      "grind": 100,
+      "press": 60,
+      "parts": {
+        "spark": 30,
+        "steady": 40,
+        "frost": 30
+      }
+    },
+    "ash": {
+      "name": "青灰残渣",
+      "color": "#94aca4",
+      "grind": 100,
+      "press": 60,
+      "parts": {
+        "steady": 3,
+        "dust": 1
+      }
+    }
+  },
+  "recipes": {
+    "heal": {
+      "name": "恢复药",
+      "parts": {
+        "life": 30,
+        "spark": 12.5,
+        "steady": 7.5
+      },
+      "effect": "heal",
+      "power": 50,
+      "dose": 0,
+      "min": 0.2,
+      "match": 75
+    },
+    "regen": {
+      "name": "再生露",
+      "parts": {
+        "life": 18,
+        "spark": 4,
+        "steady": 12,
+        "seed": 6
+      },
+      "effect": "regen",
+      "power": 65,
+      "dose": 0,
+      "min": 0.2,
+      "match": 75
+    },
+    "revive": {
+      "name": "复活药",
+      "parts": {
+        "life": 35,
+        "spark": 20,
+        "steady": 10,
+        "seed": 35
+      },
+      "effect": "revive",
+      "power": 40,
+      "dose": 150,
+      "min": 0.6,
+      "match": 75
+    },
+    "freeze": {
+      "name": "冰冻剂",
+      "parts": {
+        "spark": 15,
+        "steady": 15,
+        "frost": 70
+      },
+      "effect": "freeze",
+      "power": 5,
+      "dose": 20,
+      "min": 0.2,
+      "match": 75
+    },
+    "cool": {
+      "name": "清凉饮",
+      "parts": {
+        "spark": 30,
+        "steady": 40,
+        "frost": 30
+      },
+      "effect": "energy",
+      "power": 35,
+      "dose": 0,
+      "min": 0.2,
+      "match": 75
+    }
+  }
+}

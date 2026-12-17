@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>灯渡 · 炼金研究室</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="lab.css">
+<header><div><small class="eyebrow">灯 渡　 /　 林 间 手 记　 III</small><h1>炼金研究室</h1></div><div class="tools">
+<button id="book">我的手记</button><button id="research">研究视图</button><button id="dev">开发者炼金室</button></div></header>
+<main>
+<section><div class="line"><h2>药材柜</h2><button id="refill">补给</button></div><p id="guide"></p><nav id="plants"></nav>
+<h3>溶剂罐</h3><div id="liquids"></div><small>按住持续倾倒，轻点加 5 ml</small>
+<h3>静置架</h3><div id="shelves"></div><div class="line"><button id="rest">放上架</button><button id="trip">出门一程</button></div><small>一程分层，二程析出残渣。曲颈瓶减少衰减。</small></section>
+<section class="bench"><div id="tabs"></div><h2 id="tool"></h2><div id="art" tabindex="0" role="button"></div>
+<div id="hint"></div><div id="actions"></div><p id="mix"></p><div id="analysis"></div></section>
+<section><h2>药瓶仓库</h2><p>拿瓶接药，点空格放入背包。</p><div id="vials"></div>
+<h3>药水包</h3><div id="pack" class="grid"></div><div class="line"><button id="rotate">旋转</button><button id="store">存回</button><button id="try">试用</button></div>
+<p id="details"></p><div id="report"></div></section></main>
+<footer id="notice" role="status">选一份药材，试试研磨和压榨的区别。</footer>
+<dialog id="editor"><button id="close">返回工作台</button><h2>开发者炼金室</h2>
+<div id="io"><button id="example">载入咖啡示例</button><button id="export">导出 JSON</button><button id="import">合并 JSON</button><input type="file" accept=".json" hidden id="file"></div>
+<div class="line"><select id="group" aria-label="类别"><option value="components">成分</option><option value="materials">药材</option><option value="recipes">标准配方</option></select><select id="row" aria-label="条目"></select><button id="new">＋ 新建</button></div>
+<form id="fields"></form><p id="warnings"></p><div id="feedback" role="status"></div></dialog>
+<dialog id="notes"><button id="back">返回</button><h2>我的手记</h2><div id="entries"></div></dialog>
+<script type="module" src="lab.mjs"></script></html>
